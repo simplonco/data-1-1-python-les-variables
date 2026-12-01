@@ -214,10 +214,6 @@ Réalise les étapes suivantes dans l'ordre :
 - échange les valeurs de ces deux variables ;
 - affiche la valeur des deux variables.
 
-### Critères d'acceptation
-
-N'oublie pas de soumettre ton lien à la ressource une fois que tu as terminé !
-
 ---
 
 [Voir la solution](solution){:.alert-info}
